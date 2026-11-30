@@ -2,7 +2,7 @@
     "metadata":  {
                      "empresa":  "ARILUB DISTRIBUIDORA LTDA",
                      "data_base":  "30/11/2026",
-                     "gerado_em":  "30/11/2026 10:00:04",
+                     "gerado_em":  "30/11/2026 11:00:04",
                      "origem":  "SQL Server Shop Control 9 - S9_Real",
                      "versao":  "PIF SQL 2.5.2"
                  },
@@ -46,8 +46,8 @@
                        "Ordem":  3022,
                        "Banco":  "BNB",
                        "Classificacao":  "OPERACIONAL",
-                       "Data_Posicao":  "25/11/2026",
-                       "Saldo":  80.4000
+                       "Data_Posicao":  "26/11/2026",
+                       "Saldo":  15058.4000
                    },
                    {
                        "Ordem":  3024,
@@ -67,15 +67,15 @@
                        "Ordem":  1017,
                        "Banco":  "BNB INVESTIMENTO",
                        "Classificacao":  "INVESTIMENTO",
-                       "Data_Posicao":  "30/10/2026",
-                       "Saldo":  453460.4100
+                       "Data_Posicao":  "26/11/2026",
+                       "Saldo":  238460.4100
                    },
                    {
                        "Ordem":  3025,
                        "Banco":  "SANTANDER INVESTIMENTO",
                        "Classificacao":  "INVESTIMENTO",
-                       "Data_Posicao":  null,
-                       "Saldo":  0.0000
+                       "Data_Posicao":  "26/11/2026",
+                       "Saldo":  200000.0000
                    }
                ],
     "recebiveis":  [
@@ -776,6 +776,18 @@
                            "Origem_Alocacao":  "SHOP9"
                        },
                        {
+                           "Ordem_SQL":  631113,
+                           "Emissao":  "30/11/2026",
+                           "Vencimento":  "28/12/2026",
+                           "Codigo_Cliente":  "4918",
+                           "Cliente":  "Loja De Material De Construcao Maria De Matos Ltda",
+                           "Descricao":  "Saída 91717/26740958 - 1/3",
+                           "Valor":  1016.22,
+                           "Ordem_Conta_Bancaria":  3021,
+                           "Banco_Projetado":  "ITAU",
+                           "Origem_Alocacao":  "SHOP9"
+                       },
+                       {
                            "Ordem_SQL":  630482,
                            "Emissao":  "03/11/2026",
                            "Vencimento":  "29/12/2026",
@@ -908,6 +920,18 @@
                            "Origem_Alocacao":  "SHOP9"
                        },
                        {
+                           "Ordem_SQL":  631114,
+                           "Emissao":  "30/11/2026",
+                           "Vencimento":  "11/01/2027",
+                           "Codigo_Cliente":  "4918",
+                           "Cliente":  "Loja De Material De Construcao Maria De Matos Ltda",
+                           "Descricao":  "Saída 91717/26740958 - 2/3",
+                           "Valor":  1016.22,
+                           "Ordem_Conta_Bancaria":  3021,
+                           "Banco_Projetado":  "ITAU",
+                           "Origem_Alocacao":  "SHOP9"
+                       },
+                       {
                            "Ordem_SQL":  630961,
                            "Emissao":  "18/11/2026",
                            "Vencimento":  "13/01/2027",
@@ -951,6 +975,18 @@
                            "Cliente":  "Francisco Pacheco Filho Me",
                            "Descricao":  "Saída 91686/12550476 - 3/3",
                            "Valor":  621.37,
+                           "Ordem_Conta_Bancaria":  3021,
+                           "Banco_Projetado":  "ITAU",
+                           "Origem_Alocacao":  "SHOP9"
+                       },
+                       {
+                           "Ordem_SQL":  631115,
+                           "Emissao":  "30/11/2026",
+                           "Vencimento":  "25/01/2027",
+                           "Codigo_Cliente":  "4918",
+                           "Cliente":  "Loja De Material De Construcao Maria De Matos Ltda",
+                           "Descricao":  "Saída 91717/26740958 - 3/3",
+                           "Valor":  1016.22,
                            "Ordem_Conta_Bancaria":  3021,
                            "Banco_Projetado":  "ITAU",
                            "Origem_Alocacao":  "SHOP9"
@@ -6959,9 +6995,9 @@
                                    }
                                ],
     "bnb":  {
-                "operacional":  80.4,
-                "investimento":  453460.41,
-                "total":  453540.81,
+                "operacional":  15058.4,
+                "investimento":  238460.41,
+                "total":  253518.81,
                 "conta_operacional":  3022,
                 "conta_investimento":  1017
             },
@@ -7028,18 +7064,18 @@
                    {
                        "Banco":  "ITAU",
                        "Saldo_Atual":  53846.27,
-                       "Entradas_Futuras":  71975.49,
+                       "Entradas_Futuras":  75024.15,
                        "Entradas_Aloc_Pendente":  0,
                        "Pagamentos_Futuros":  0,
                        "Debitos_Programados":  0,
                        "Debitos_Programados_Nominais":  0,
                        "Debitos_Ja_Incorporados_Saldo":  0,
                        "Saidas_Futuras":  0,
-                       "Saldo_Projetado":  125821.76
+                       "Saldo_Projetado":  128870.42
                    },
                    {
                        "Banco":  "BNB",
-                       "Saldo_Atual":  80.4,
+                       "Saldo_Atual":  15058.4,
                        "Entradas_Futuras":  24150,
                        "Entradas_Aloc_Pendente":  0,
                        "Pagamentos_Futuros":  0,
@@ -7047,7 +7083,7 @@
                        "Debitos_Programados_Nominais":  0,
                        "Debitos_Ja_Incorporados_Saldo":  0,
                        "Saidas_Futuras":  0,
-                       "Saldo_Projetado":  24230.4
+                       "Saldo_Projetado":  39208.4
                    },
                    {
                        "Banco":  "SANTANDER",
@@ -8517,1849 +8553,1849 @@
                                       "Banco":  "ITAU",
                                       "Data":  "28/12/2026",
                                       "Saldo_Anterior":  107022.08,
-                                      "Recebiveis":  1509.38,
+                                      "Recebiveis":  2525.60,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  108531.46
+                                      "Saldo_Projetado":  109547.68
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "29/12/2026",
-                                      "Saldo_Anterior":  108531.46,
+                                      "Saldo_Anterior":  109547.68,
                                       "Recebiveis":  8899.69,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  117431.15
+                                      "Saldo_Projetado":  118447.37
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "30/12/2026",
-                                      "Saldo_Anterior":  117431.15,
+                                      "Saldo_Anterior":  118447.37,
                                       "Recebiveis":  1356.01,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  118787.16
+                                      "Saldo_Projetado":  119803.38
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "31/12/2026",
-                                      "Saldo_Anterior":  118787.16,
+                                      "Saldo_Anterior":  119803.38,
                                       "Recebiveis":  552.80,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  119339.96
+                                      "Saldo_Projetado":  120356.18
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "01/01/2027",
-                                      "Saldo_Anterior":  119339.96,
+                                      "Saldo_Anterior":  120356.18,
                                       "Recebiveis":  1292.93,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  120632.89
+                                      "Saldo_Projetado":  121649.11
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "02/01/2027",
-                                      "Saldo_Anterior":  120632.89,
+                                      "Saldo_Anterior":  121649.11,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  120632.89
+                                      "Saldo_Projetado":  121649.11
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "03/01/2027",
-                                      "Saldo_Anterior":  120632.89,
+                                      "Saldo_Anterior":  121649.11,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  120632.89
+                                      "Saldo_Projetado":  121649.11
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "04/01/2027",
-                                      "Saldo_Anterior":  120632.89,
+                                      "Saldo_Anterior":  121649.11,
                                       "Recebiveis":  764.21,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  121397.10
+                                      "Saldo_Projetado":  122413.32
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "05/01/2027",
-                                      "Saldo_Anterior":  121397.10,
+                                      "Saldo_Anterior":  122413.32,
                                       "Recebiveis":  532.05,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  121929.15
+                                      "Saldo_Projetado":  122945.37
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "06/01/2027",
-                                      "Saldo_Anterior":  121929.15,
+                                      "Saldo_Anterior":  122945.37,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  121929.15
+                                      "Saldo_Projetado":  122945.37
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "07/01/2027",
-                                      "Saldo_Anterior":  121929.15,
+                                      "Saldo_Anterior":  122945.37,
                                       "Recebiveis":  621.37,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  122550.52
+                                      "Saldo_Projetado":  123566.74
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "08/01/2027",
-                                      "Saldo_Anterior":  122550.52,
+                                      "Saldo_Anterior":  123566.74,
                                       "Recebiveis":  529.65,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  123080.17
+                                      "Saldo_Projetado":  124096.39
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "09/01/2027",
-                                      "Saldo_Anterior":  123080.17,
+                                      "Saldo_Anterior":  124096.39,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  123080.17
+                                      "Saldo_Projetado":  124096.39
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "10/01/2027",
-                                      "Saldo_Anterior":  123080.17,
+                                      "Saldo_Anterior":  124096.39,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  123080.17
+                                      "Saldo_Projetado":  124096.39
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "11/01/2027",
-                                      "Saldo_Anterior":  123080.17,
-                                      "Recebiveis":  0,
+                                      "Saldo_Anterior":  124096.39,
+                                      "Recebiveis":  1016.22,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  123080.17
+                                      "Saldo_Projetado":  125112.61
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "12/01/2027",
-                                      "Saldo_Anterior":  123080.17,
+                                      "Saldo_Anterior":  125112.61,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  123080.17
+                                      "Saldo_Projetado":  125112.61
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "13/01/2027",
-                                      "Saldo_Anterior":  123080.17,
+                                      "Saldo_Anterior":  125112.61,
                                       "Recebiveis":  1356.01,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  124436.18
+                                      "Saldo_Projetado":  126468.62
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "14/01/2027",
-                                      "Saldo_Anterior":  124436.18,
+                                      "Saldo_Anterior":  126468.62,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  124436.18
+                                      "Saldo_Projetado":  126468.62
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "15/01/2027",
-                                      "Saldo_Anterior":  124436.18,
+                                      "Saldo_Anterior":  126468.62,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  124436.18
+                                      "Saldo_Projetado":  126468.62
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "16/01/2027",
-                                      "Saldo_Anterior":  124436.18,
+                                      "Saldo_Anterior":  126468.62,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  124436.18
+                                      "Saldo_Projetado":  126468.62
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "17/01/2027",
-                                      "Saldo_Anterior":  124436.18,
+                                      "Saldo_Anterior":  126468.62,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  124436.18
+                                      "Saldo_Projetado":  126468.62
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "18/01/2027",
-                                      "Saldo_Anterior":  124436.18,
+                                      "Saldo_Anterior":  126468.62,
                                       "Recebiveis":  764.21,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125200.39
+                                      "Saldo_Projetado":  127232.83
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "19/01/2027",
-                                      "Saldo_Anterior":  125200.39,
+                                      "Saldo_Anterior":  127232.83,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125200.39
+                                      "Saldo_Projetado":  127232.83
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "20/01/2027",
-                                      "Saldo_Anterior":  125200.39,
+                                      "Saldo_Anterior":  127232.83,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125200.39
+                                      "Saldo_Projetado":  127232.83
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "21/01/2027",
-                                      "Saldo_Anterior":  125200.39,
+                                      "Saldo_Anterior":  127232.83,
                                       "Recebiveis":  621.37,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  127854.20
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "22/01/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  127854.20,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  127854.20
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "23/01/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  127854.20,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  127854.20
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "24/01/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  127854.20,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  127854.20
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "25/01/2027",
-                                      "Saldo_Anterior":  125821.76,
-                                      "Recebiveis":  0,
+                                      "Saldo_Anterior":  127854.20,
+                                      "Recebiveis":  1016.22,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "26/01/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "27/01/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "28/01/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "29/01/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "30/01/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "31/01/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "01/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "02/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "03/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "04/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "05/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "06/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "07/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "08/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "09/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "10/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "11/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "12/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "13/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "14/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "15/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "16/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "17/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "18/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "19/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "20/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "21/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "22/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "23/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "24/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "25/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "26/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "27/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "ITAU",
                                       "Data":  "28/02/2027",
-                                      "Saldo_Anterior":  125821.76,
+                                      "Saldo_Anterior":  128870.42,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  125821.76
+                                      "Saldo_Projetado":  128870.42
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "30/11/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "01/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "02/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "03/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "04/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "05/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "06/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "07/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "08/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "09/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "10/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "11/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "12/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "13/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "14/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "15/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "16/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "17/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "18/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  80.4
+                                      "Saldo_Projetado":  15058.4
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "19/12/2026",
-                                      "Saldo_Anterior":  80.4,
+                                      "Saldo_Anterior":  15058.4,
                                       "Recebiveis":  24150.00,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "20/12/2026",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "21/12/2026",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "22/12/2026",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "23/12/2026",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "24/12/2026",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "25/12/2026",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "26/12/2026",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "27/12/2026",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "28/12/2026",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "29/12/2026",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "30/12/2026",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "31/12/2026",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "01/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "02/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "03/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "04/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "05/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "06/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "07/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "08/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "09/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "10/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "11/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "12/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "13/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "14/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "15/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "16/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "17/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "18/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "19/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "20/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "21/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "22/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "23/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "24/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "25/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "26/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "27/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "28/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "29/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "30/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "31/01/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "01/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "02/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "03/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "04/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "05/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "06/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "07/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "08/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "09/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "10/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "11/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "12/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "13/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "14/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "15/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "16/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "17/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "18/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "19/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "20/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "21/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "22/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "23/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "24/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "25/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "26/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "27/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "BNB",
                                       "Data":  "28/02/2027",
-                                      "Saldo_Anterior":  24230.40,
+                                      "Saldo_Anterior":  39208.40,
                                       "Recebiveis":  0,
                                       "Pagamentos_Previstos":  0,
                                       "Programados_Nominais":  0,
                                       "Programados_Ja_Incorporados":  0,
                                       "Programados_Efeito_Projecao":  0,
                                       "Saidas_Efeito_Projecao":  0,
-                                      "Saldo_Projetado":  24230.40
+                                      "Saldo_Projetado":  39208.40
                                   },
                                   {
                                       "Banco":  "SANTANDER",
@@ -13655,7 +13691,7 @@
                              },
                              {
                                  "Banco":  "BNB",
-                                 "Menor_Saldo":  80.4,
+                                 "Menor_Saldo":  15058.4,
                                  "Data_Menor_Saldo":  "30/11/2026",
                                  "Primeira_Data_Risco":  null,
                                  "Necessidade_Cobertura":  0
@@ -13720,7 +13756,7 @@
                             },
                     "30d":  {
                                 "dias":  30,
-                                "recebiveis":  135310.89,
+                                "recebiveis":  136327.11,
                                 "pagamentos":  47409.35,
                                 "debitos_programados":  43488.20,
                                 "debitos_programados_nominais":  46093.32,
@@ -13728,13 +13764,13 @@
                                 "pagamentos_nao_alocados":  47409.35,
                                 "total_saidas":  90897.55,
                                 "total_saidas_nominais":  93502.67,
-                                "qtd_recebiveis":  62,
+                                "qtd_recebiveis":  63,
                                 "qtd_pagamentos":  82,
                                 "qtd_debitos_programados":  23
                             },
                     "60d":  {
                                 "dias":  60,
-                                "recebiveis":  143225.49,
+                                "recebiveis":  146274.15,
                                 "pagamentos":  65230.78,
                                 "debitos_programados":  53455.68,
                                 "debitos_programados_nominais":  56060.80,
@@ -13742,13 +13778,13 @@
                                 "pagamentos_nao_alocados":  65230.78,
                                 "total_saidas":  118686.46,
                                 "total_saidas_nominais":  121291.58,
-                                "qtd_recebiveis":  73,
+                                "qtd_recebiveis":  76,
                                 "qtd_pagamentos":  137,
                                 "qtd_debitos_programados":  27
                             },
                     "90d":  {
                                 "dias":  90,
-                                "recebiveis":  144485.49,
+                                "recebiveis":  147534.15,
                                 "pagamentos":  110174.20,
                                 "debitos_programados":  61361.82,
                                 "debitos_programados_nominais":  63966.94,
@@ -13756,7 +13792,7 @@
                                 "pagamentos_nao_alocados":  110174.20,
                                 "total_saidas":  171536.02,
                                 "total_saidas_nominais":  174141.14,
-                                "qtd_recebiveis":  76,
+                                "qtd_recebiveis":  79,
                                 "qtd_pagamentos":  190,
                                 "qtd_debitos_programados":  29
                             }
@@ -13773,19 +13809,19 @@
                        "horizonte_sql_dias":  90
                    },
     "auditoria":  {
-                      "saldo_operacional":  113674.33,
-                      "investimentos":  453460.41,
-                      "saldo_consolidado":  567134.74,
-                      "bnb_operacional":  80.4,
-                      "bnb_investimento":  453460.41,
-                      "bnb_total":  453540.81,
+                      "saldo_operacional":  128652.33,
+                      "investimentos":  438460.41,
+                      "saldo_consolidado":  567112.74,
+                      "bnb_operacional":  15058.4,
+                      "bnb_investimento":  238460.41,
+                      "bnb_total":  253518.81,
                       "mercado_pago_operacional":  1031.33,
                       "caixa_operacional":  81,
                       "caixa_misto":  -797.4019,
                       "caixa_particular":  0,
-                      "recebiveis_30d":  135310.89,
-                      "recebiveis_60d":  143225.49,
-                      "recebiveis_90d":  144485.49,
+                      "recebiveis_30d":  136327.11,
+                      "recebiveis_60d":  146274.15,
+                      "recebiveis_90d":  147534.15,
                       "recebiveis_aloc_pendente":  44957,
                       "pagamentos_30d":  47409.35,
                       "pagamentos_60d":  65230.78,
@@ -13802,7 +13838,7 @@
                       "pagamentos_nao_alocados_30d":  47409.35,
                       "pagamentos_nao_alocados_60d":  65230.78,
                       "pagamentos_nao_alocados_90d":  110174.20,
-                      "qtd_recebiveis_90d":  76,
+                      "qtd_recebiveis_90d":  79,
                       "qtd_pagamentos_90d":  190,
                       "qtd_debitos_programados_90d":  29,
                       "total_saidas_30d":  90897.55,
